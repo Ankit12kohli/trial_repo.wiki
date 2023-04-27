@@ -10,4 +10,7 @@
 
 ![123](./preview_56483.jpg)
 
+**This is bold.**
+
+_This is italic_
 
