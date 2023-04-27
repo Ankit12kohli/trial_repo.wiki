@@ -12,5 +12,13 @@
 
 **This is bold.**
 
-_This is italic_
+_This is italic._
+
+`This is a code block`
+
+* this is 1
+* this is 1
+
+
+
 
