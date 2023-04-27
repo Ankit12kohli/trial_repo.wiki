@@ -6,3 +6,8 @@
 
 [Google Search Engine](www.google.com)
 
+![Warehouse Image](preview_56483.jpg)
+
+![123](./preview_56483.jpg)
+
+
